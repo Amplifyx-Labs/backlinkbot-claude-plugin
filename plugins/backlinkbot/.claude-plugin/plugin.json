@@ -1,0 +1,18 @@
+{
+  "name": "backlinkbot",
+  "version": "0.1.0",
+  "description": "Run BacklinkBot from Claude: find sites that could link to you, find their editors, draft and approve outreach, and track the backlinks you win.",
+  "author": {
+    "name": "AmplifyX Labs",
+    "url": "https://backlinkbot.ai"
+  },
+  "homepage": "https://backlinkbot.ai",
+  "license": "MIT",
+  "keywords": ["seo", "backlinks", "link-building", "outreach", "directories"],
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://backlinkbot.ai/docs/mcp",
+  "privacyPolicyUrl": "https://backlinkbot.ai/privacy",
+  "termsOfServiceUrl": "https://backlinkbot.ai/terms",
+  "supportUrl": "https://backlinkbot.ai/contact",
+  "repository": "https://github.com/Amplifyx-Labs/backlinkbot-claude-plugin"
+}

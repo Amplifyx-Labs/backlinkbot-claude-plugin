@@ -1,0 +1,20 @@
+{
+  "name": "backlinkbot",
+  "owner": {
+    "name": "AmplifyX Labs",
+    "url": "https://backlinkbot.ai"
+  },
+  "metadata": {
+    "description": "BacklinkBot for Claude Code: find link opportunities, run outreach and track the backlinks you win."
+  },
+  "plugins": [
+    {
+      "name": "backlinkbot",
+      "source": "./plugins/backlinkbot",
+      "description": "Run BacklinkBot from Claude: find sites that could link to you, find their editors, draft and approve outreach, and track the backlinks you win.",
+      "version": "0.1.0",
+      "category": "marketing",
+      "keywords": ["seo", "backlinks", "link-building", "outreach", "directories"]
+    }
+  ]
+}

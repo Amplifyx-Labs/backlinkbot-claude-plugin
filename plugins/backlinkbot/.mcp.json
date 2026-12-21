@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "backlinkbot": {
+      "type": "http",
+      "url": "https://app.backlinkbot.ai/api/mcp"
+    }
+  }
+}
