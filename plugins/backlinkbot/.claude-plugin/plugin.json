@@ -1,6 +1,6 @@
 {
   "name": "backlinkbot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run BacklinkBot from Claude: find sites that could link to you, find their editors, draft and approve outreach, and track the backlinks you win.",
   "author": {
     "name": "AmplifyX Labs",
